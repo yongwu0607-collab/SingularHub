@@ -1,0 +1,17 @@
+# MATLAB
+*.asv
+
+# Large raw/processed imaging data (multi-GB)
+*.mat
+
+# Generated session packages (reproducible from scripts + raw .mat)
+HTBCI_sessions/
+
+# Office temp lock files
+~$*
+
+# IDE / OS
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store
